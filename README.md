@@ -78,6 +78,17 @@ When I'm not coding, you'll find me 🎵 **jamming out to music**, 🏃 **poundi
 
 ---
 
+## ⭐ GitHub Highlights
+
+<a href="https://github.com/vicpro2162/Fastify-crash-course-practice">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=vicpro2162&repo=Fastify-crash-course-practice&theme=radical" />
+</a>
+<a href="https://github.com/vicpro2162/TodoList">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=vicpro2162&repo=TodoList&theme=radical" />
+</a>
+
+---
+
 ## 🧠 What I'm Learning Right Now
 
 ### 🛡️ Cybersecurity
