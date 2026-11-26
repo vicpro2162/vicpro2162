@@ -52,7 +52,6 @@ When I'm not coding, you'll find me 🎵 **jamming out to music**, 🏃 **poundi
 
 ### Design & AI 🎨
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini%20CLI-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white)
 
 ### Security & Best Practices 🔒
